@@ -95,12 +95,12 @@ I'm **Abhinav Kathait**, a developer focused on building scalable web applicatio
 
 <div align="center">
 
-|         🎮 PROJECT         |     🧩 TECHNOLOGY    | 📝 DESCRIPTION                                        |
-| :------------------------: | :------------------: | :---------------------------------------------------- |
-|      💼 **JOB PORTAL**     |        `MERN`        | Full-stack platform for candidates & recruiters       |
-|   🏦 **DIGITAL BANKING**   | `JAVA + SPRING BOOT` | Banking system with secure transactions & REST APIs   |
-|    💰 **MONEY MANAGER**    |        `JAVA`        | Income, expense & personal finance management         |
-| 🤖 **DOCUMENT AI CHATBOT** |     `GENAI + RAG`    | Ask questions and retrieve information from documents |
+|         🎮 PROJECT          |    🧩 TECHNOLOGY     | 📝 DESCRIPTION                                           |
+| :-------------------------: | :-----------------: | :------------------------------------------------------ |
+|       💼 **JOB PORTAL**      |       `MERN`        | Full-stack platform for candidates & recruiters         |
+| 🏦 **BANK MANAGEMENT SYSTEM** | `JAVA + SPRING BOOT` | Banking system with account management & transactions   |
+|     💰 **MONEY MANAGER**     |       `JAVA`        | Income, expense & personal finance management           |
+| 🤖 **HIVE MIND – MULTI AI** |   `GENAI + LLMs`    | Unified multi-AI platform integrating multiple AI models in one interface |
 
 </div>
 
